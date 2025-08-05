@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.smcliente">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".InformacoesApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name=".QuartosActivity"
+            android:label="@string/title_activity_quartos"
+            android:parentActivityName=".ConsultaActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.ConsultaActivity" />
+        </activity>
+        <activity
+            android:name=".CodigoActivity"
+            android:label="@string/title_activity_codigo"
+            android:parentActivityName=".RecuperaSenhaActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.RecuperaSenhaActivity" />
+        </activity>
+        <activity
+            android:name=".ConsultaActivity"
+            android:label="@string/title_activity_consulta"
+            android:parentActivityName=".MenuActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.MenuActivity" />
+        </activity>
+        <activity
+            android:name=".Teste"
+            android:label="@string/title_activity_teste"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".HistoricoDetalhadoActivity"
+            android:label="@string/title_activity_historico_detalhado"
+            android:parentActivityName=".HistoricoActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.HistoricoActivity" />
+        </activity>
+        <activity
+            android:name=".EscolhaQuartoActivity"
+            android:label="@string/title_activity_escolha_quarto"
+            android:parentActivityName=".ReservaActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.ReservaActivity" />
+        </activity>
+        <activity
+            android:name=".HistoricoActivity"
+            android:label="@string/title_activity_historico"
+            android:parentActivityName=".MenuActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.MenuActivity" />
+        </activity>
+        <activity
+            android:name=".CadastraReservaActivity"
+            android:label="@string/title_activity_cadastra_reserva"
+            android:parentActivityName=".EscolhaQuartoActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.ReservaActivity" />
+        </activity>
+        <activity
+            android:name=".RecuperaSenhaActivity"
+            android:label="@string/title_activity_recupera_senha"
+            android:parentActivityName=".MainActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.MainActivity" />
+        </activity>
+        <activity
+            android:name=".ReservaActivity"
+            android:label="@string/title_activity_reserva"
+            android:parentActivityName=".MenuActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.MenuActivity" />
+        </activity>
+        <activity
+            android:name=".CadastraUsuarioActivity"
+            android:label="@string/title_activity_cadastra_usuario"
+            android:parentActivityName=".MainActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.MainActivity" />
+        </activity>
+        <activity
+            android:name=".MenuActivity"
+            android:label="@string/title_activity_menu"
+            android:parentActivityName=".MainActivity"
+            android:theme="@style/AppTheme.NoActionBar">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value="com.example.smcliente.MainActivity" />
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:label="@string/app_name"
+            android:theme="@style/AppTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

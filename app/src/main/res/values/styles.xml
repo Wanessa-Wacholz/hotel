@@ -1,0 +1,38 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:textColor">@color/corTexto</item>
+        <item name="android:windowBackground">@color/corFundo</item>
+        <item name="android:editTextColor">@color/corTexto</item>
+        <item name="android:textColorHint">@color/corTexto</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+    <style name="corBotao" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/botao_customizado</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_margin">10dp</item>
+    </style>
+
+    <style name="titulo" parent="android:TextAppearance.Material.Widget.TextView">
+        <item name="android:textSize">20dp</item>
+        <item name="android:textStyle">bold|italic</item>
+        <item name="android:textColor">#FFF</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_margin">20dp</item>
+    </style>
+
+</resources>

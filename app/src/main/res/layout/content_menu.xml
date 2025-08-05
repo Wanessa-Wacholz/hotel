@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".MenuActivity"
+    tools:showIn="@layout/activity_menu"
+    android:layout_margin="20dp">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/bMenuReserva"
+                style="@style/corBotao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="NOVA RESERVA" />
+
+            <Button
+                android:id="@+id/bMenuHistorico"
+                style="@style/corBotao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="HISTÓRICO" />
+
+            <Button
+                android:id="@+id/bMenuAlterarDados"
+                style="@style/corBotao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ALTERAR DADOS" />
+
+            <Button
+                android:id="@+id/bMenuExcluir"
+                style="@style/corBotao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Excluir" />
+
+            <Button
+                android:id="@+id/bMenuConsulta"
+                style="@style/corBotao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Consulta" />
+
+            <Button
+                android:id="@+id/bMenuSair"
+                style="@style/corBotao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sair" />
+        </TableLayout>
+    </ScrollView>
+
+
+</LinearLayout>

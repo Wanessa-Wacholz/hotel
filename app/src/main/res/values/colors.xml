@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#002D55</color>
+    <color name="colorPrimaryDark">#FFF</color>
+    <color name="colorAccent">#FFF</color>
+    <color name="corTexto">#FFF</color>
+    <color name="corFundo">#001E3C</color>
+    <color name="corFundoBotao">#EB2C3957</color>
+</resources>
